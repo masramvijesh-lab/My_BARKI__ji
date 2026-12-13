@@ -11,7 +11,8 @@ steps:
 - uses: actions/setup-java@v4
   with:
 distribution: temurin
-java-version: 17- name: Accept licenses
+java-version: 17-
+name: Accept licenses
 run: echo y | "$ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager" --licenses || true
 - uses: gradle/actions/setup-gradle@v4
 with:
